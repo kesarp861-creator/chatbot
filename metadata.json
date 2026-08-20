@@ -1,0 +1,6 @@
+{
+  "name": "RLS College of BCA",
+  "description": "Official comprehensive academic portal for RLS College of BCA featuring AI College Assistant chatbot, student dashboard, attendance calculator, courses catalog, interactive timetable, faculty directory, events, and campus contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
